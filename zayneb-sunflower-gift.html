@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Zayneb, My Sunflower 🌻</title>
+    <meta name="description" content="A little universe made with love for Zayneb — my Sunflower.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Pure pitch-black canvas and smooth typography */
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #000000;
+            color: #FFF8E7;
+            overflow: hidden;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .font-serif-display {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Warm golden sunbeam aura behind the sunflower */
+        .sun-aura {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: min(88vw, 620px);
+            height: min(88vw, 620px);
+            background: radial-gradient(
+                circle,
+                rgba(255, 213, 79, 0.22) 0%,
+                rgba(255, 179, 0, 0.11) 36%,
+                rgba(255, 143, 0, 0.04) 60%,
+                rgba(0, 0, 0, 0) 76%
+            );
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            animation: sunBreathe 4.5s ease-in-out infinite;
+        }
+
+        @keyframes sunBreathe {
+            0%, 100% {
+                transform: translate(-50%, -50%) scale(0.95);
+                opacity: 0.82;
+            }
+            50% {
+                transform: translate(-50%, -50%) scale(1.07);
+                opacity: 1;
+            }
+        }
+
+        /* Gentle swaying & blooming pulse for central sunflower */
+        @keyframes sunflowerBloom {
+            0%, 100% {
+                transform: scale(1) rotate(0deg);
+            }
+            50% {
+                transform: scale(1.028) rotate(1.5deg);
+            }
+        }
+
+        .sunflower-center-animate {
+            animation: sunflowerBloom 5.2s ease-in-out infinite;
+        }
+
+        /* Slow rotation for outer golden petal ring */
+        @keyframes slowPetalSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes slowPetalSpinReverse {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+
+        .petal-ring-outer {
+            transform-origin: 150px 150px;
+            animation: slowPetalSpin 68s linear infinite;
+        }
+
+        .petal-ring-inner {
+            transform-origin: 150px 150px;
+            animation: slowPetalSpinReverse 48s linear infinite;
+        }
+
+        /* Golden glow shadow on SVG sunflower */
+        .sunflower-glow {
+            filter: drop-shadow(0 0 18px rgba(255, 179, 0, 0.55)) drop-shadow(0 0 42px rgba(255, 143, 0, 0.28));
+        }
+
+        /* Warm obsidian glassmorphism panels */
+        .amber-glass {
+            background: rgba(16, 12, 6, 0.76);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 213, 79, 0.24);
+            box-shadow: 0 10px 34px rgba(0, 0, 0, 0.88);
+        }
+
+        /* Subtle editable text highlight on focus */
+        [contenteditable="true"]:focus {
+            outline: none;
+            background: rgba(255, 179, 0, 0.14);
+            border-radius: 0.5rem;
+            box-shadow: 0 0 0 1px rgba(255, 213, 79, 0.55);
+        }
+
+        /* Opening Gift Curtain Transition */
+        #openingOverlay {
+            transition: opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1), transform 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        #openingOverlay.bloomed {
+            opacity: 0;
+            transform: scale(1.07);
+            pointer-events: none;
+        }
+
+        /* Gentle floating icon animation */
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+
+        .animate-float {
+            animation: gentleFloat 3.8s ease-in-out infinite;
+        }
+
+        /* Hide scrollbars inside modal */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-black text-[#FFF8E7] relative w-full h-full flex items-center justify-center">
+
+    <!-- 1. Romantic Opening Overlay ("A LITTLE WORLD MADE FOR ZAYNEB") -->
+    <div id="openingOverlay" class="fixed inset-0 z-50 bg-black flex flex-col items-center justify-center px-6 text-center">
+        <!-- Soft Golden Sunburst Behind Button -->
+        <div class="absolute w-80 h-80 sm:w-[440px] sm:h-[440px] bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-md w-full flex flex-col items-center">
+            <!-- Animated Mini Golden Sunflower Emblem -->
+            <div class="animate-float mb-6">
+                <div class="w-24 h-24 rounded-full bg-amber-500/10 border border-amber-300/35 flex items-center justify-center shadow-[0_0_45px_rgba(255,179,0,0.4)]">
+                    <svg viewBox="0 0 100 100" class="w-16 h-16 drop-shadow-[0_0_12px_rgba(255,213,79,0.75)]">
+                        <g fill="#FFB300">
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(0 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(30 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(60 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(90 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(120 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(150 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(180 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(210 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(240 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(270 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(300 50 50)" />
+                            <ellipse cx="50" cy="18" rx="6" ry="15" transform="rotate(330 50 50)" />
+                        </g>
+                        <g fill="#FFD54F">
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(15 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(45 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(75 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(105 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(135 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(165 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(195 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(225 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(255 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(285 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(315 50 50)" />
+                            <ellipse cx="50" cy="21" rx="4.5" ry="12" transform="rotate(345 50 50)" />
+                        </g>
+                        <circle cx="50" cy="50" r="18" fill="#3E2209" stroke="#FF8F00" stroke-width="2" />
+                        <circle cx="50" cy="50" r="13" fill="#261404" />
+                    </svg>
+                </div>
+            </div>
+
+            <p class="text-[11px] uppercase tracking-[0.35em] text-amber-300/80 mb-2 font-medium">
+                A LITTLE WORLD MADE FOR ZAYNEB
+            </p>
+            <h1 id="overlayTitle" class="font-serif-display text-4xl sm:text-5xl text-[#FFF8E7] font-semibold tracking-tight mb-4 drop-shadow-[0_0_20px_rgba(255,179,0,0.4)]">
+                Zayneb, You Are My Sunshine
+            </h1>
+            <p class="font-serif-display italic text-lg sm:text-xl text-amber-100/80 mb-8 leading-relaxed">
+                "Even with miles between us, you still bring light into my days. One day, I hope there will be no screen between our smiles — just you and me, finally saying hello in person."
+            </p>
+
+            <!-- Glowing Golden Sunflower Reveal Button -->
+            <button id="openGiftBtn" onclick="openSunflowerGift()" class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#FF8F00] via-[#FFB300] to-[#FFD54F] text-[#1A0F00] font-semibold tracking-wider uppercase text-xs sm:text-sm shadow-[0_0_32px_rgba(255,179,0,0.65)] hover:shadow-[0_0_48px_rgba(255,213,79,0.95)] hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer border border-amber-100/50">
+                <span>Open Your Little Universe</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform duration-300 group-hover:rotate-45" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+            </button>
+
+            <p class="mt-4 text-[11px] text-amber-200/45">
+                Made of golden light, little memories, and a whole lot of love — from Mouad to you 🌻
+            </p>
+        </div>
+    </div>
+
+    <!-- Ambient Golden Sunbeam Glow -->
+    <div class="sun-aura"></div>
+
+    <!-- Fullscreen Interactive Canvas: Golden Dust Motes, Sunbeams, Drifting Petals, Pink Hearts & Sequential Heart Words -->
+    <canvas id="sunflowerCanvas" class="absolute inset-0 w-full h-full z-10 block cursor-grab active:cursor-grabbing"></canvas>
+
+    <!-- 2. Central Circular Sunflower-Framed Photo -->
+    <div id="sunflowerCenterWrapper" class="relative z-20 flex flex-col items-center justify-center pointer-events-none">
+        <div onclick="handleCenterSunflowerClick()" class="relative w-44 h-44 sm:w-52 sm:h-52 md:w-56 md:h-56 sunflower-center-animate pointer-events-auto group cursor-pointer flex items-center justify-center">
+            
+            <!-- Layered SVG Sunflower with Circular Photo Clip -->
+            <svg viewBox="0 0 300 300" class="w-full h-full sunflower-glow overflow-visible">
+                <defs>
+                    <!-- Circular Clip Path for the Center Photo -->
+                    <clipPath id="sunflowerPhotoClip">
+                        <circle cx="150" cy="150" r="68" />
+                    </clipPath>
+
+                    <!-- Rich Golden Petal Gradients -->
+                    <linearGradient id="outerPetalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#FFD54F" />
+                        <stop offset="55%" stop-color="#FFB300" />
+                        <stop offset="100%" stop-color="#E65100" />
+                    </linearGradient>
+
+                    <linearGradient id="innerPetalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#FFF176" />
+                        <stop offset="60%" stop-color="#FFCA28" />
+                        <stop offset="100%" stop-color="#FF8F00" />
+                    </linearGradient>
+
+                    <!-- Seed Ring Metallic Amber Gradient -->
+                    <radialGradient id="seedRingGrad" cx="50%" cy="50%" r="50%">
+                        <stop offset="68%" stop-color="#241203" />
+                        <stop offset="88%" stop-color="#4E2A08" />
+                        <stop offset="100%" stop-color="#FFB300" />
+                    </radialGradient>
+
+                    <!-- Default Golden-Hour Couple & Sunflower Illustration Pattern -->
+                    <linearGradient id="sunsetSkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#2B1505" />
+                        <stop offset="45%" stop-color="#7C3A06" />
+                        <stop offset="80%" stop-color="#FFB300" />
+                        <stop offset="100%" stop-color="#FFD54F" />
+                    </linearGradient>
+                </defs>
+
+                <!-- Layer 1: Outer Sunflower Petals (24 sculpted petals generated via JS for crisp symmetry) -->
+                <g id="outerPetalsGroup" class="petal-ring-outer"></g>
+
+                <!-- Layer 2: Inner Luminous Sunflower Petals (24 offset petals) -->
+                <g id="innerPetalsGroup" class="petal-ring-inner"></g>
+
+                <!-- Layer 3: Sunflower Seed Cushion Ring -->
+                <circle cx="150" cy="150" r="80" fill="url(#seedRingGrad)" stroke="#FF8F00" stroke-width="2" />
+                <g id="seedDotsGroup"></g>
+
+                <!-- Layer 4: Circular Photo Frame Inside the Sunflower Heart -->
+                <g clip-path="url(#sunflowerPhotoClip)">
+                    <!-- Default Romantic Golden-Hour Silhouette Illustration (shown before upload) -->
+                    <g id="defaultIllustration">
+                        <rect x="80" y="80" width="140" height="140" fill="url(#sunsetSkyGrad)" />
+                        <!-- Glowing Setting Sun -->
+                        <circle cx="150" cy="148" r="36" fill="#FFF8E7" opacity="0.9" />
+                        <circle cx="150" cy="148" r="48" fill="#FFD54F" opacity="0.35" />
+                        <!-- Rolling Golden Meadow -->
+                        <path d="M75,185 Q150,165 225,185 L225,225 L75,225 Z" fill="#1E0E02" />
+                        <!-- Romantic Couple Silhouette Leaning Together -->
+                        <g fill="#140901">
+                            <!-- Left figure -->
+                            <circle cx="139" cy="153" r="6.5" />
+                            <path d="M128,185 C128,167 133,161 139,161 C145,161 149,167 149,185 Z" />
+                            <!-- Right figure -->
+                            <circle cx="152" cy="156" r="6" />
+                            <path d="M143,185 C143,169 147,163 152,163 C158,163 162,169 162,185 Z" />
+                            <!-- Small sunflower held between them -->
+                            <line x1="146" y1="168" x2="146" y2="184" stroke="#140901" stroke-width="1.8" />
+                            <circle cx="146" cy="166" r="3.5" fill="#FFB300" />
+                        </g>
+                    </g>
+
+                    <!-- Uploaded User Photo (hidden until uploaded) -->
+                    <image 
+                        id="centerPhoto" 
+                        href="" 
+                        x="82" y="82" width="136" height="136" 
+                        preserveAspectRatio="xMidYMid slice"
+                        class="hidden"
+                    />
+
+                    <!-- Hover Tint Overlay -->
+                    <circle id="photoHoverTint" cx="150" cy="150" r="68" fill="rgba(0,0,0,0)" class="transition-all duration-300 group-hover:fill-black/45" />
+                </g>
+
+                <!-- Inner Golden Rim Around Photo -->
+                <circle cx="150" cy="150" r="68" fill="none" stroke="#FFD54F" stroke-width="2.5" />
+                <circle cx="150" cy="150" r="72" fill="none" stroke="rgba(255, 179, 0, 0.45)" stroke-width="1" stroke-dasharray="3 3" />
+            </svg>
+
+            <!-- Hover / Tap Upload Prompt (Hidden in Presentation Mode) -->
+            <div id="photoUploadPrompt" class="absolute inset-0 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+                <div class="bg-black/75 backdrop-blur-sm p-2.5 rounded-full border border-amber-300/45 text-amber-200 mb-1 shadow-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                </div>
+                <span class="text-[11px] font-medium tracking-wider uppercase text-[#FFF8E7] drop-shadow">Add Zayneb's Photo</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Top Header: Editable Romantic Dedication & Live Multilingual Spotlight -->
+    <header id="topHeader" class="fixed top-0 left-0 right-0 z-30 flex flex-col items-center pt-4 sm:pt-6 px-4 pointer-events-none transition-opacity duration-500">
+        <div class="pointer-events-auto text-center mb-2.5 max-w-xl">
+            <h2 
+                id="dedicationTitle" 
+                contenteditable="true" 
+                spellcheck="false"
+                oninput="syncOverlayTitle()"
+                title="Click to edit title"
+                class="font-serif-display text-3xl sm:text-4xl md:text-5xl font-semibold text-[#FFF8E7] drop-shadow-[0_0_22px_rgba(255,179,0,0.5)] px-3 py-0.5 cursor-text transition-all"
+            >Zayneb, My Sunflower</h2>
+            <p 
+                id="dedicationSubtitle" 
+                contenteditable="true" 
+                spellcheck="false"
+                title="Click to edit your message"
+                class="font-serif-display italic text-sm sm:text-base text-amber-200/85 px-3 py-0.5 cursor-text mt-0.5"
+            >Across every mile, my heart still turns toward you. 🌻</p>
+        </div>
+
+        <!-- Live Multilingual Spotlight Pill -->
+        <div class="amber-glass px-4 py-1.5 rounded-full flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-pink-500 animate-ping"></span>
+            <span id="spotlightPhrase" class="font-serif-display italic text-base sm:text-lg text-pink-300 tracking-wide">My Sunflower</span>
+            <span class="text-amber-200/25">|</span>
+            <span id="spotlightLang" class="text-[11px] uppercase tracking-widest text-amber-300/85 font-medium">Just for Zayneb</span>
+        </div>
+    </header>
+
+    <!-- 4. Love Letter Modal -->
+    <div id="loveLetterModal" class="fixed inset-0 z-40 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4 transition-opacity duration-300">
+        <div class="amber-glass max-w-lg w-full rounded-3xl p-6 sm:p-8 relative border border-amber-300/35 shadow-[0_0_60px_rgba(255,179,0,0.25)] text-center">
+            <!-- Close Button -->
+            <button onclick="toggleLoveLetter()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 hover:bg-amber-500/20 text-amber-200 flex items-center justify-center transition-colors cursor-pointer" title="Close Letter">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+
+            <!-- Golden Sunflower Badge -->
+            <div class="w-11 h-11 mx-auto mb-3 rounded-full bg-amber-500/15 border border-amber-300/35 flex items-center justify-center text-[#FFD54F]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+            </div>
+
+            <h3 id="letterGreeting" contenteditable="true" spellcheck="false" class="font-serif-display text-2xl sm:text-3xl font-semibold text-[#FFD54F] mb-3 px-2 cursor-text">
+                My Dearest Zayneb,
+            </h3>
+
+            <div 
+                id="letterBody" 
+                contenteditable="true" 
+                spellcheck="false"
+                class="font-serif-display italic text-lg sm:text-xl text-[#FFF8E7]/90 leading-relaxed mb-5 px-3 py-2 cursor-text max-h-60 overflow-y-auto"
+            >
+                <p class="mb-3">I wish I could put all of this into one hug instead of a message on a screen. Even though miles separate us, you have become someone I look forward to hearing from, someone who can make an ordinary day feel a little brighter.</p>
+                <p class="mb-3">We have not had our first in-person hello yet, but I hope that day is still ahead of us — a day when distance becomes just a chapter we can look back on. Until then, I want to keep building this story with patience, honesty, laughter, and care.</p>
+                <p>You are my Sunflower, Zayneb. Keep growing, keep chasing the future you want, and never forget how special you are to me.</p>
+            </div>
+
+            <p id="letterSignature" contenteditable="true" spellcheck="false" class="font-serif-display text-xl sm:text-2xl font-medium text-amber-300 px-2 cursor-text">
+                With all my love,<br>Mouad 🌻
+            </p>
+
+            <p id="letterEditHint" class="mt-4 text-[11px] text-amber-200/45">
+                You can edit any highlighted words before presenting this little gift.
+            </p>
+        </div>
+    </div>
+
+    <!-- 5. A personal note about the two of you -->
+    <div id="storyModal" class="fixed inset-0 z-40 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="amber-glass max-w-2xl w-full max-h-[88vh] overflow-y-auto rounded-3xl p-6 sm:p-8 relative border border-amber-300/35 shadow-[0_0_60px_rgba(255,179,0,0.25)]">
+            <button onclick="toggleStoryModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 hover:bg-amber-500/20 text-amber-200 flex items-center justify-center transition-colors cursor-pointer" title="Close Our Story" aria-label="Close Our Story">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+            <div class="text-center pt-2">
+                <p class="text-[10px] uppercase tracking-[0.32em] text-amber-300/75 mb-2">A little chapter written for us</p>
+                <h3 id="storyTitle" contenteditable="true" spellcheck="false" class="font-serif-display text-3xl sm:text-4xl font-semibold text-[#FFD54F] mb-3 px-2 cursor-text">Our Story, Still Blooming</h3>
+                <p id="storyIntro" contenteditable="true" spellcheck="false" class="font-serif-display italic text-lg text-[#FFF8E7]/90 leading-relaxed max-w-xl mx-auto mb-6 cursor-text">
+                    Our story is growing across miles for now. We are still waiting for that first hello in person, but distance does not stop you from being part of my days. I hope we keep choosing kindness, patience, and honesty as we write whatever comes next.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+                <article class="rounded-2xl border border-amber-300/20 bg-black/35 p-4">
+                    <p class="text-[10px] uppercase tracking-[0.22em] text-amber-300/65 mb-2">01 · Your nickname</p>
+                    <h4 class="font-serif-display text-xl text-[#FFD54F] mb-1">My Sunflower 🌻</h4>
+                    <p id="storyNickname" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/80 cursor-text">Because when I think of you, I think of warmth, softness, and a little light finding its way into my day.</p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/20 bg-black/35 p-4">
+                    <p class="text-[10px] uppercase tracking-[0.22em] text-amber-300/65 mb-2">02 · The distance</p>
+                    <h4 class="font-serif-display text-xl text-[#FFD54F] mb-1">Far apart, still close</h4>
+                    <p id="storyDistance" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/80 cursor-text">We may not share the same place yet, but I still find little reasons to think of you. One day, I hope the miles become a story we tell side by side.</p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/20 bg-black/35 p-4">
+                    <p class="text-[10px] uppercase tracking-[0.22em] text-amber-300/65 mb-2">03 · Your special day</p>
+                    <h4 class="font-serif-display text-xl text-[#FFD54F] mb-1">April 17 ✨</h4>
+                    <p id="storyBirthday" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/80 cursor-text">The day the world got you. I hope every year brings you more peace, confidence, beautiful opportunities, and progress toward the future you are working for.</p>
+                </article>
+                <article class="rounded-2xl border border-amber-300/20 bg-black/35 p-4">
+                    <p class="text-[10px] uppercase tracking-[0.22em] text-amber-300/65 mb-2">04 · A day we look forward to</p>
+                    <h4 class="font-serif-display text-xl text-[#FFD54F] mb-1">Our first hello</h4>
+                    <p id="storyFirstMeeting" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/80 cursor-text">No screen, no signal, no goodnight message to end the moment. Just a real smile, a real conversation, and the beginning of a memory we can finally share in person.</p>
+                </article>
+            </div>
+            <p class="font-serif-display italic text-center text-amber-200/80 mt-6">Still growing, one day at a time. 🌻</p>
+        </div>
+    </div>
+
+    <!-- 6. Little reasons, written from Mouad to Zayneb -->
+    <div id="reasonsModal" class="fixed inset-0 z-40 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="amber-glass max-w-xl w-full max-h-[88vh] overflow-y-auto rounded-3xl p-6 sm:p-8 relative border border-pink-300/25 shadow-[0_0_60px_rgba(244,63,94,0.15)]">
+            <button onclick="toggleReasonsModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 hover:bg-pink-500/20 text-pink-200 flex items-center justify-center transition-colors cursor-pointer" title="Close Reasons" aria-label="Close Reasons">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+            <div class="text-center pt-2 mb-5">
+                <p class="text-[10px] uppercase tracking-[0.32em] text-pink-300/70 mb-2">Not a complete list</p>
+                <h3 id="reasonsTitle" contenteditable="true" spellcheck="false" class="font-serif-display text-3xl sm:text-4xl font-semibold text-[#FFD54F] mb-2 cursor-text">A Few Reasons I Cherish You</h3>
+                <p class="font-serif-display italic text-sm text-amber-100/70">Some feelings are bigger than a list.</p>
+            </div>
+            <div class="space-y-3">
+                <div class="flex gap-3 items-start rounded-2xl bg-black/30 border border-pink-300/15 p-4"><span class="font-serif-display text-xl text-pink-300">01</span><p id="reason1" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/90 cursor-text">You bring a little warmth into ordinary days, even when we are far apart.</p></div>
+                <div class="flex gap-3 items-start rounded-2xl bg-black/30 border border-pink-300/15 p-4"><span class="font-serif-display text-xl text-pink-300">02</span><p id="reason2" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/90 cursor-text">I have someone I genuinely look forward to hearing from.</p></div>
+                <div class="flex gap-3 items-start rounded-2xl bg-black/30 border border-pink-300/15 p-4"><span class="font-serif-display text-xl text-pink-300">03</span><p id="reason3" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/90 cursor-text">I admire that you are building your own future, one step at a time.</p></div>
+                <div class="flex gap-3 items-start rounded-2xl bg-black/30 border border-pink-300/15 p-4"><span class="font-serif-display text-xl text-pink-300">04</span><p id="reason4" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/90 cursor-text">You remind me that closeness is not measured only in kilometres.</p></div>
+                <div class="flex gap-3 items-start rounded-2xl bg-black/30 border border-pink-300/15 p-4"><span class="font-serif-display text-xl text-pink-300">05</span><p id="reason5" contenteditable="true" spellcheck="false" class="text-sm leading-relaxed text-[#FFF8E7]/90 cursor-text">Because you are you — my Zayneb, my Sunflower. 🌻</p></div>
+            </div>
+            <p class="font-serif-display italic text-center text-pink-200/80 mt-5">And there are still so many more.</p>
+        </div>
+    </div>
+
+    <!-- 7. Bottom Interactive Controls Bar -->
+    <footer id="bottomControls" class="fixed bottom-4 sm:bottom-5 left-0 right-0 z-30 flex flex-col items-center gap-2 px-4 transition-opacity duration-500">
+        <!-- Hidden File Input -->
+        <input type="file" id="photoInput" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
+
+        <div class="flex flex-wrap items-center justify-center gap-2">
+            <!-- Upload Photo -->
+            <button onclick="triggerPhotoUpload()" class="amber-glass hover:bg-amber-950/60 active:scale-95 transition-all duration-200 px-3.5 py-2 rounded-full flex items-center gap-1.5 text-xs font-medium text-[#FFF8E7] border border-amber-400/35 cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-[#FFD54F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <span>Zayneb's Photo</span>
+            </button>
+
+            <!-- Love Letter Modal -->
+            <button onclick="toggleLoveLetter()" class="amber-glass hover:bg-amber-950/60 active:scale-95 transition-all duration-200 px-3.5 py-2 rounded-full flex items-center gap-1.5 text-xs font-medium text-[#FFF8E7] border border-amber-400/35 cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-[#FFD54F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <span>Love Letter</span>
+            </button>
+
+            <!-- Personal Story -->
+            <button onclick="toggleStoryModal()" class="amber-glass hover:bg-amber-950/60 active:scale-95 transition-all duration-200 px-3.5 py-2 rounded-full flex items-center gap-1.5 text-xs font-medium text-[#FFF8E7] border border-amber-400/35 cursor-pointer">
+                <span class="text-[#FFD54F]">✦</span>
+                <span>Our Story</span>
+            </button>
+
+            <!-- Little Reasons -->
+            <button onclick="toggleReasonsModal()" class="amber-glass hover:bg-pink-500/10 active:scale-95 transition-all duration-200 px-3.5 py-2 rounded-full flex items-center gap-1.5 text-xs font-medium text-pink-200 border border-pink-400/25 cursor-pointer">
+                <span>♥</span>
+                <span>Why You</span>
+            </button>
+
+            <!-- Music Box Melody Toggle -->
+            <button onclick="toggleMusicBox()" class="amber-glass hover:bg-amber-950/60 active:scale-95 transition-all duration-200 px-3.5 py-2 rounded-full flex items-center gap-1.5 text-xs font-medium text-[#FFF8E7] border border-amber-400/35 cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-[#FFD54F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+                </svg>
+                <span id="musicStatusLabel">Music: Off</span>
+            </button>
+
+            <!-- Build / Replay One-by-One Heart Assembly Button -->
+            <button onclick="startOneByOneHeartAssembly(true)" class="amber-glass hover:bg-pink-500/20 active:scale-95 transition-all duration-200 px-3.5 py-2 rounded-full flex items-center gap-1.5 text-xs font-medium text-pink-300 border border-pink-400/35 cursor-pointer" title="Replay the one-by-one pink heart assembly">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+                <span>Build Heart</span>
+            </button>
+
+            <!-- Present Mode Button -->
+            <button onclick="enterPresentationMode()" class="bg-gradient-to-r from-[#FF8F00] via-[#FFB300] to-[#FFD54F] hover:brightness-110 active:scale-95 transition-all duration-200 px-4 py-2 rounded-full flex items-center gap-1.5 text-xs font-semibold text-[#1A0F00] shadow-[0_0_22px_rgba(255,179,0,0.55)] cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+                <span>Present Mode</span>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Minimal Presentation Mode Bar -->
+    <div id="presentationBar" class="fixed bottom-4 right-4 z-40 hidden items-center gap-2">
+        <button onclick="toggleLoveLetter()" class="amber-glass px-3.5 py-1.5 rounded-full text-xs text-[#FFD54F] hover:text-white flex items-center gap-1.5 cursor-pointer border border-amber-300/35">
+            <span>Read Love Letter 🌻</span>
+        </button>
+        <button onclick="toggleStoryModal()" class="amber-glass px-3 py-1.5 rounded-full text-xs text-amber-200 hover:text-white cursor-pointer">Our Story</button>
+        <button onclick="toggleReasonsModal()" class="amber-glass px-3 py-1.5 rounded-full text-xs text-pink-300 hover:text-white cursor-pointer">Why You</button>
+        <button onclick="startOneByOneHeartAssembly(true)" class="amber-glass px-3 py-1.5 rounded-full text-xs text-pink-300 hover:text-white cursor-pointer" title="Replay Heart Assembly">
+            ♥ Replay
+        </button>
+        <button onclick="exitPresentationMode()" class="amber-glass px-3 py-1.5 rounded-full text-[11px] text-white/55 hover:text-white cursor-pointer">
+            Edit
+        </button>
+    </div>
+
+    <!-- Subtle Custom Toast -->
+    <div id="toast" class="fixed top-28 left-1/2 -translate-x-1/2 z-50 amber-glass px-4 py-2 rounded-full text-xs text-pink-200 border border-pink-400/40 opacity-0 pointer-events-none transition-opacity duration-300">
+        Updated!
+    </div>
+
+    <script>
+        /**
+         * Love in 68 world languages, plus a little Moroccan Darija and a message just for Zayneb
+         */
+        const LOVE_LANGUAGES = [
+            { text: "I love you", lang: "English" },
+            { text: "Je t'aime", lang: "French" },
+            { text: "Te amo", lang: "Spanish" },
+            { text: "أحبك", lang: "Arabic" },
+            { text: "Ti amo", lang: "Italian" },
+            { text: "Ich liebe dich", lang: "German" },
+            { text: "愛してる", lang: "Japanese" },
+            { text: "사랑해", lang: "Korean" },
+            { text: "我爱你", lang: "Mandarin Chinese" },
+            { text: "Eu te amo", lang: "Portuguese" },
+            { text: "Я тебя люблю", lang: "Russian" },
+            { text: "मैं तुमसे प्यार करता हूँ", lang: "Hindi" },
+            { text: "Seni seviyorum", lang: "Turkish" },
+            { text: "Ik hou van jou", lang: "Dutch" },
+            { text: "Σ' αγαπώ", lang: "Greek" },
+            { text: "Jag älskar dig", lang: "Swedish" },
+            { text: "Kocham Cię", lang: "Polish" },
+            { text: "Anh yêu em", lang: "Vietnamese" },
+            { text: "ฉันรักคุณ", lang: "Thai" },
+            { text: "Aku cinta kamu", lang: "Indonesian" },
+            { text: "Nakupenda", lang: "Swahili" },
+            { text: "אני אוהב אותך", lang: "Hebrew" },
+            { text: "دوستت دارم", lang: "Persian" },
+            { text: "Te iubesc", lang: "Romanian" },
+            { text: "Miluji tě", lang: "Czech" },
+            { text: "Szeretlek", lang: "Hungarian" },
+            { text: "Rakastan sinua", lang: "Finnish" },
+            { text: "Jeg elsker deg", lang: "Norwegian" },
+            { text: "Jeg elsker dig", lang: "Danish" },
+            { text: "Я тебе кохаю", lang: "Ukrainian" },
+            { text: "Mahal kita", lang: "Tagalog" },
+            { text: "আমি তোমায় ভালোবাসি", lang: "Bengali" },
+            { text: "நான் உன்னை காதலிக்கிறேன்", lang: "Tamil" },
+            { text: "నేను నిన్ను ప్రేమిస్తున్నాను", lang: "Telugu" },
+            { text: "ميں تم سے پيار کرتا ہوں", lang: "Urdu" },
+            { text: "Saya cintakan awak", lang: "Malay" },
+            { text: "T'estimo", lang: "Catalan" },
+            { text: "Maite zaitut", lang: "Basque" },
+            { text: "Volim te", lang: "Croatian" },
+            { text: "Ljubim te", lang: "Slovenian" },
+            { text: "Ég elska þig", lang: "Icelandic" },
+            { text: "Is breá liom tú", lang: "Irish" },
+            { text: "Rwy'n dy garu di", lang: "Welsh" },
+            { text: "Ngiyakuthanda", lang: "Zulu" },
+            { text: "Ek het jou lief", lang: "Afrikaans" },
+            { text: "Aloha wau iā ʻoe", lang: "Hawaiian" },
+            { text: "Aroha ahau ki a koe", lang: "Māori" },
+            { text: "Ես սիրում եմ քեզ", lang: "Armenian" },
+            { text: "მიყვარხარ", lang: "Georgian" },
+            { text: "Мен сені сүйемін", lang: "Kazakh" },
+            { text: "Би чамд хайртай", lang: "Mongolian" },
+            { text: "म तिमीलाई माया गर्छु", lang: "Nepali" },
+            { text: "මම ඔයාට ආදරෙයි", lang: "Sinhala" },
+            { text: "ខ្ញុំស្រឡាញ់អ្នក", lang: "Khmer" },
+            { text: "ຂ້ອຍຮັກເຈົ້າ", lang: "Lao" },
+            { text: "ချစ်တယ်", lang: "Burmese" },
+            { text: "Inħobbok", lang: "Maltese" },
+            { text: "Te dua", lang: "Albanian" },
+            { text: "Aš tave myliu", lang: "Lithuanian" },
+            { text: "Es tevi mīlu", lang: "Latvian" },
+            { text: "Ma armastan sind", lang: "Estonian" },
+            { text: "Obicham te", lang: "Bulgarian" },
+            { text: "Amo-te", lang: "Galician" },
+            { text: "Mi amas vin", lang: "Esperanto" },
+            { text: "Ke a go rata", lang: "Setswana" },
+            { text: "Ina son ku", lang: "Hausa" },
+            { text: "Mo ni fe re", lang: "Yoruba" },
+            { text: "Aheri", lang: "Amharic" },
+            { text: "كنبغيك يا زينب", lang: "Moroccan Darija" },
+            { text: "My Sunflower", lang: "Just for Zayneb" }
+        ];
+
+        // Warm Sunflower Gold, Amber & Cream Palette
+        const SUNFLOWER_COLORS = [
+            '#FFD54F', // Bright Sunflower Gold
+            '#FFB300', // Rich Amber Gold
+            '#FF8F00', // Deep Honey Orange
+            '#FFE082', // Soft Sunlight Yellow
+            '#FFF8E7', // Warm Cream Sparkle
+            '#FFCA28'  // Radiant Marigold
+        ];
+
+        // Luminous Pink, Rose & Magenta Palette for Multilingual Words & Heart Effects
+        const PINK_HEART_COLORS = [
+            '#FF2A85', // Neon Hot Pink
+            '#FF5C9D', // Luminous Rose Pink
+            '#F43F5E', // Vibrant Crimson Rose
+            '#FB7185', // Soft Blush Pink
+            '#FF85B3', // Pastel Bubblegum Glow
+            '#E879F9', // Radiant Magenta Pink
+            '#FDA4AF'  // Delicate Petal Rose
+        ];
+
+        /**
+         * Build intricate layered SVG sunflower petals & seed ring around the center photo
+         */
+        function buildSunflowerSVG() {
+            const outerGroup = document.getElementById('outerPetalsGroup');
+            const innerGroup = document.getElementById('innerPetalsGroup');
+            const seedsGroup = document.getElementById('seedDotsGroup');
+            const svgNS = 'http://www.w3.org/2000/svg';
+
+            const petalCount = 24;
+            for (let i = 0; i < petalCount; i++) {
+                const angle = (i * 360) / petalCount;
+
+                // Outer sculpted sunflower petal
+                const outerPetal = document.createElementNS(svgNS, 'path');
+                outerPetal.setAttribute('d', 'M150,74 C139,46 143,18 150,4 C157,18 161,46 150,74 Z');
+                outerPetal.setAttribute('fill', 'url(#outerPetalGrad)');
+                outerPetal.setAttribute('stroke', '#FFE082');
+                outerPetal.setAttribute('stroke-width', '0.6');
+                outerPetal.setAttribute('transform', `rotate(${angle} 150 150)`);
+                outerGroup.appendChild(outerPetal);
+
+                // Inner offset luminous petal
+                const innerPetal = document.createElementNS(svgNS, 'path');
+                innerPetal.setAttribute('d', 'M150,76 C141,54 145,28 150,15 C155,28 159,54 150,76 Z');
+                innerPetal.setAttribute('fill', 'url(#innerPetalGrad)');
+                innerPetal.setAttribute('transform', `rotate(${angle + 7.5} 150 150)`);
+                innerGroup.appendChild(innerPetal);
+            }
+
+            // Concentric sunflower seed dots between r=70 and r=78
+            const seedCount = 44;
+            for (let s = 0; s < seedCount; s++) {
+                const theta = (s / seedCount) * Math.PI * 2;
+                const radius = s % 2 === 0 ? 73.5 : 76.5;
+                const cx = 150 + Math.cos(theta) * radius;
+                const cy = 150 + Math.sin(theta) * radius;
+
+                const dot = document.createElementNS(svgNS, 'circle');
+                dot.setAttribute('cx', cx.toFixed(2));
+                dot.setAttribute('cy', cy.toFixed(2));
+                dot.setAttribute('r', '1.35');
+                dot.setAttribute('fill', s % 2 === 0 ? '#FFB300' : '#8D4908');
+                seedsGroup.appendChild(dot);
+            }
+        }
+
+        // Canvas Setup
+        const canvas = document.getElementById('sunflowerCanvas');
+        const ctx = canvas.getContext('2d');
+
+        let width = window.innerWidth;
+        let height = window.innerHeight;
+        let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        // Scene Collections
+        let heartWords = [];
+        let goldenMotes = [];
+        let driftingPetals = [];
+        let floatingHearts = [];
+        let burstParticles = [];
+
+        // Sequential One-by-One Assembly State
+        let assemblyTimers = [];
+        let isAssembling = false;
+        let assemblyStarted = false;
+
+        // Interactive Parallax & Bloom State
+        let parallaxX = 0;
+        let parallaxY = 0;
+        let targetParallaxX = 0;
+        let targetParallaxY = 0;
+        let isDragging = false;
+        let lastPointerX = 0;
+        let lastPointerY = 0;
+        let bloomPulse = 0;
+        let isPresentationMode = false;
+        let time = 0;
+
+        /**
+         * Resize Canvas Responsively
+         */
+        function resizeCanvas() {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+            canvas.width = width * dpr;
+            canvas.height = height * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        /**
+         * Parametric Heart Coordinate Generator
+         * Maps parameter t in [0, 2*PI] onto a symmetric heart curve around the sunflower
+         */
+        function getHeartCurvePoint(t, scaleFactor = 1.0) {
+            const x = 16 * Math.pow(Math.sin(t), 3) * scaleFactor;
+            const y = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) * scaleFactor;
+            return { x, y };
+        }
+
+        /**
+         * Initialize Sequential Multilingual Heart Words, Golden Motes, Drifting Petals & Pink Hearts
+         */
+        function initScene() {
+            heartWords = [];
+            goldenMotes = [];
+            driftingPetals = [];
+            floatingHearts = [];
+
+            const isMobile = width < 640;
+            const totalWords = isMobile ? 54 : 76;
+
+            for (let i = 0; i < totalWords; i++) {
+                const langObj = LOVE_LANGUAGES[i % LOVE_LANGUAGES.length];
+
+                // Alternate between an outer main heart contour and a slightly tighter inner heart contour
+                const isOuter = i < Math.ceil(totalWords * 0.68);
+                const layerIndex = isOuter ? i : (i - Math.ceil(totalWords * 0.68));
+                const layerTotal = isOuter ? Math.ceil(totalWords * 0.68) : (totalWords - Math.ceil(totalWords * 0.68));
+
+                // Start from top cleft (t = 0) and sweep symmetrically down to bottom tip (t = PI) and up
+                const t = (layerIndex / layerTotal) * Math.PI * 2;
+                const contourScale = isOuter ? 1.04 : 0.86;
+                const pt = getHeartCurvePoint(t, contourScale);
+
+                // Spawn position outside the screen along the outward radial vector
+                const spawnAngle = t - Math.PI / 2;
+                const spawnRadius = 26 + (i % 5) * 3;
+                const spawnX = Math.cos(spawnAngle) * spawnRadius;
+                const spawnY = Math.sin(spawnAngle) * spawnRadius;
+
+                heartWords.push({
+                    text: langObj.text,
+                    lang: langObj.lang,
+                    t: t,
+                    contourScale: contourScale,
+                    targetX: pt.x,
+                    targetY: pt.y,
+                    spawnX: spawnX,
+                    spawnY: spawnY,
+                    spawnZ: (Math.random() - 0.5) * 260,
+                    released: false,
+                    progress: 0, // 0 = at spawn edge, 1 = locked into heart curve
+                    lockFlash: 0,
+                    fontSize: isMobile ? (isOuter ? 10.5 : 9) : (isOuter ? 13 : 10.5),
+                    color: PINK_HEART_COLORS[i % PINK_HEART_COLORS.length],
+                    phase: Math.random() * Math.PI * 2
+                });
+            }
+
+            // Warm golden dust motes floating across the black canvas
+            const moteCount = isMobile ? 55 : 95;
+            for (let i = 0; i < moteCount; i++) {
+                goldenMotes.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    size: 0.9 + Math.random() * 2.2,
+                    speedY: -0.15 - Math.random() * 0.35,
+                    speedX: (Math.random() - 0.5) * 0.25,
+                    alphaPhase: Math.random() * Math.PI * 2,
+                    color: SUNFLOWER_COLORS[Math.floor(Math.random() * SUNFLOWER_COLORS.length)]
+                });
+            }
+
+            // Soft glowing sunflower petals drifting gently in the background
+            const petalCount = isMobile ? 16 : 28;
+            for (let i = 0; i < petalCount; i++) {
+                driftingPetals.push(createDriftingPetal(true));
+            }
+
+            // Rising luminous pink hearts floating gently across the black background
+            const bgHeartCount = isMobile ? 22 : 38;
+            for (let i = 0; i < bgHeartCount; i++) {
+                floatingHearts.push(createFloatingPinkHeart(true));
+            }
+        }
+
+        /**
+         * Create a drifting glowing sunflower petal
+         */
+        function createDriftingPetal(randomY = false) {
+            return {
+                x: Math.random() * width,
+                y: randomY ? Math.random() * height : -25 - Math.random() * 40,
+                length: 9 + Math.random() * 8,
+                width: 4 + Math.random() * 3.5,
+                speedY: 0.45 + Math.random() * 0.65,
+                swayAmp: 0.6 + Math.random() * 0.9,
+                rotation: Math.random() * Math.PI * 2,
+                rotSpeed: (Math.random() - 0.5) * 0.025,
+                phase: Math.random() * Math.PI * 2,
+                alpha: 0.24 + Math.random() * 0.35,
+                color: SUNFLOWER_COLORS[Math.floor(Math.random() * 4)]
+            };
+        }
+
+        /**
+         * Draw a crisp golden petal on the 2D canvas
+         */
+        function drawGoldenPetal(x, y, length, petalWidth, rotation, color, alpha) {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.rotate(rotation);
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            ctx.moveTo(0, -length / 2);
+            ctx.quadraticCurveTo(petalWidth, 0, 0, length / 2);
+            ctx.quadraticCurveTo(-petalWidth, 0, 0, -length / 2);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        }
+
+        /**
+         * Create a rising glowing pink heart for the background atmosphere
+         */
+        function createFloatingPinkHeart(randomY = false) {
+            return {
+                x: Math.random() * width,
+                y: randomY ? Math.random() * height : height + 25 + Math.random() * 60,
+                size: 6 + Math.random() * 10,
+                speedY: 0.4 + Math.random() * 0.7,
+                swayAmp: 0.45 + Math.random() * 0.85,
+                rotation: (Math.random() - 0.5) * 0.4,
+                phase: Math.random() * Math.PI * 2,
+                alpha: 0.22 + Math.random() * 0.35,
+                color: PINK_HEART_COLORS[Math.floor(Math.random() * PINK_HEART_COLORS.length)]
+            };
+        }
+
+        /**
+         * Draw a crisp, glowing heart particle on 2D canvas
+         */
+        function drawPinkHeartShape(x, y, size, rotation, color, alpha, glow = false) {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.rotate(rotation);
+            ctx.globalAlpha = Math.max(0, Math.min(1, alpha));
+            ctx.fillStyle = color;
+
+            if (glow) {
+                ctx.shadowColor = color;
+                ctx.shadowBlur = 10;
+            }
+
+            ctx.beginPath();
+            const topCurveHeight = size * 0.3;
+            ctx.moveTo(0, topCurveHeight);
+            ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+            ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.4, 0, size);
+            ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.4, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+            ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        }
+
+        /**
+         * Sequential One-by-One Word-Assembly Animation into the Pink Heart Shape
+         */
+        function startOneByOneHeartAssembly(showToastMsg = false) {
+            // Clear any running assembly timers
+            assemblyTimers.forEach(t => clearTimeout(t));
+            assemblyTimers = [];
+
+            assemblyStarted = true;
+            isAssembling = true;
+
+            // Reset every word back to its outer spawn origin
+            heartWords.forEach(w => {
+                w.released = false;
+                w.progress = 0;
+                w.lockFlash = 0;
+            });
+
+            if (showToastMsg) {
+                showToast('Building your pink heart word by word ♥');
+            }
+
+            const phraseEl = document.getElementById('spotlightPhrase');
+            const langEl = document.getElementById('spotlightLang');
+            const stepDelayMs = 85; // Each word enters sequentially every 85ms
+
+            heartWords.forEach((word, index) => {
+                const timer = setTimeout(() => {
+                    word.released = true;
+                    word.lockFlash = 1.0;
+
+                    // Update top spotlight pill in sync with each arriving language
+                    if (phraseEl && langEl) {
+                        phraseEl.textContent = word.text;
+                        langEl.textContent = `${word.lang} (${index + 1}/${heartWords.length})`;
+                    }
+
+                    // Gentle pink heart sparkle when each word locks into its heart coordinate
+                    const cx = width / 2;
+                    const cy = height / 2;
+                    const minDim = Math.min(width, height);
+                    const unitScale = minDim / 37;
+
+                    for (let s = 0; s < 2; s++) {
+                        burstParticles.push({
+                            x: cx + word.targetX * unitScale + (Math.random() - 0.5) * 10,
+                            y: cy + word.targetY * unitScale + (Math.random() - 0.5) * 10,
+                            vx: (Math.random() - 0.5) * 1.6,
+                            vy: -0.4 - Math.random() * 1.4,
+                            size: 6 + Math.random() * 5,
+                            rotation: (Math.random() - 0.5) * 0.5,
+                            rotSpeed: (Math.random() - 0.5) * 0.04,
+                            life: 0.95,
+                            kind: 'heart',
+                            color: PINK_HEART_COLORS[(index + s) % PINK_HEART_COLORS.length]
+                        });
+                    }
+
+                    // Final celebratory pink heart & sunshine bloom when the last word locks in
+                    if (index === heartWords.length - 1) {
+                        setTimeout(() => {
+                            isAssembling = false;
+                            triggerSunshineBloom();
+                        }, 650);
+                    }
+                }, index * stepDelayMs);
+
+                assemblyTimers.push(timer);
+            });
+        }
+
+        /**
+         * Cubic Ease-Out Helper for smooth landing
+         */
+        function easeOutCubic(x) {
+            return 1 - Math.pow(1 - x, 3);
+        }
+
+        /**
+         * Main Render & Animation Loop
+         */
+        function animate() {
+            time += 0.016;
+
+            // Pitch black background
+            ctx.fillStyle = '#000000';
+            ctx.fillRect(0, 0, width, height);
+
+            const cx = width / 2;
+            const cy = height / 2;
+
+            // 1. Subtle rotating golden sunbeams radiating behind the sunflower
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.rotate(time * 0.04);
+            const rayCount = 16;
+            const maxRayLen = Math.max(width, height) * 0.72;
+            for (let r = 0; r < rayCount; r++) {
+                const rayAngle = (r / rayCount) * Math.PI * 2;
+                ctx.save();
+                ctx.rotate(rayAngle);
+                const grad = ctx.createLinearGradient(0, 0, maxRayLen, 0);
+                grad.addColorStop(0, 'rgba(255, 213, 79, 0.06)');
+                grad.addColorStop(0.45, 'rgba(255, 179, 0, 0.025)');
+                grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+                ctx.fillStyle = grad;
+                ctx.beginPath();
+                ctx.moveTo(0, 0);
+                ctx.lineTo(maxRayLen, -28);
+                ctx.lineTo(maxRayLen, 28);
+                ctx.closePath();
+                ctx.fill();
+                ctx.restore();
+            }
+            ctx.restore();
+
+            // 2. Floating golden dust motes
+            for (let i = 0; i < goldenMotes.length; i++) {
+                const m = goldenMotes[i];
+                m.y += m.speedY;
+                m.x += m.speedX + Math.sin(time + m.alphaPhase) * 0.15;
+
+                if (m.y < -10) m.y = height + 10;
+                if (m.x < -10) m.x = width + 10;
+                if (m.x > width + 10) m.x = -10;
+
+                const alpha = 0.25 + 0.65 * Math.abs(Math.sin(time * 1.8 + m.alphaPhase));
+                ctx.save();
+                ctx.globalAlpha = alpha;
+                ctx.fillStyle = m.color;
+                ctx.beginPath();
+                ctx.arc(m.x, m.y, m.size, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+
+            // 3. Drifting golden sunflower petals
+            for (let i = 0; i < driftingPetals.length; i++) {
+                const p = driftingPetals[i];
+                p.y += p.speedY;
+                p.x += Math.sin(time * 1.2 + p.phase) * p.swayAmp + parallaxX * 0.7;
+                p.rotation += p.rotSpeed;
+
+                if (p.y > height + 30) {
+                    driftingPetals[i] = createDriftingPetal(false);
+                } else {
+                    drawGoldenPetal(p.x, p.y, p.length, p.width, p.rotation, p.color, p.alpha);
+                }
+            }
+
+            // 3b. Rising glowing pink hearts across the background
+            for (let i = 0; i < floatingHearts.length; i++) {
+                const fh = floatingHearts[i];
+                fh.y -= fh.speedY;
+                fh.x += Math.sin(time * 1.5 + fh.phase) * fh.swayAmp + parallaxX * 0.5;
+
+                if (fh.y < -30) {
+                    floatingHearts[i] = createFloatingPinkHeart(false);
+                } else {
+                    drawPinkHeartShape(
+                        fh.x,
+                        fh.y,
+                        fh.size,
+                        fh.rotation + Math.sin(time + fh.phase) * 0.15,
+                        fh.color,
+                        fh.alpha,
+                        true
+                    );
+                }
+            }
+
+            // 4. Pink Heart & Golden Petal Burst Particles
+            for (let i = burstParticles.length - 1; i >= 0; i--) {
+                const bp = burstParticles[i];
+                bp.x += bp.vx;
+                bp.y += bp.vy;
+                bp.vx *= 0.97;
+                bp.vy *= 0.97;
+                if (bp.kind === 'heart') {
+                    bp.vy -= 0.025; // Gentle upward float for pink hearts
+                }
+                bp.rotation += bp.rotSpeed;
+                bp.life -= 0.014;
+
+                if (bp.life <= 0) {
+                    burstParticles.splice(i, 1);
+                } else if (bp.kind === 'heart') {
+                    drawPinkHeartShape(bp.x, bp.y, bp.size, bp.rotation, bp.color, bp.life, true);
+                } else if (bp.isPetal) {
+                    drawGoldenPetal(bp.x, bp.y, bp.size * 1.8, bp.size * 0.75, bp.rotation, bp.color, bp.life * 0.85);
+                } else {
+                    ctx.save();
+                    ctx.globalAlpha = bp.life;
+                    ctx.fillStyle = bp.color;
+                    ctx.beginPath();
+                    ctx.arc(bp.x, bp.y, bp.size, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                }
+            }
+
+            // 5. Sequential One-by-One Multilingual Pink Heart Formation
+            if (!isDragging) {
+                targetParallaxX *= 0.94;
+                targetParallaxY *= 0.94;
+            }
+            parallaxX += (targetParallaxX - parallaxX) * 0.1;
+            parallaxY += (targetParallaxY - parallaxY) * 0.1;
+            bloomPulse *= 0.92;
+
+            // Gentle heartbeat pulse once the heart is assembled
+            const heartBeatScale = 1 + Math.max(0, Math.sin(time * 2.4)) * 0.045 + bloomPulse * 0.16;
+            const minDim = Math.min(width, height);
+            const heartUnitScale = (minDim / 37) * heartBeatScale;
+            const fov = 560;
+
+            const renderList = [];
+
+            for (let i = 0; i < heartWords.length; i++) {
+                const w = heartWords[i];
+                if (!w.released) continue;
+
+                // Smoothly advance word from outer edge (0) to its exact heart coordinate (1)
+                if (w.progress < 1) {
+                    w.progress = Math.min(1, w.progress + 0.032);
+                }
+                w.lockFlash *= 0.91;
+
+                const eased = easeOutCubic(w.progress);
+
+                // Subtle living shimmer once locked in place
+                const floatX = Math.sin(time * 1.8 + w.phase) * 0.14 * eased;
+                const floatY = Math.cos(time * 1.5 + w.phase) * 0.14 * eased;
+
+                const curHeartX = w.spawnX + (w.targetX + floatX - w.spawnX) * eased;
+                const curHeartY = w.spawnY + (w.targetY + floatY - w.spawnY) * eased;
+                const curZ = w.spawnZ * (1 - eased);
+
+                // Apply subtle 3D parallax tilt
+                const wx = curHeartX * heartUnitScale;
+                const wy = curHeartY * heartUnitScale;
+
+                const cosY = Math.cos(parallaxX);
+                const sinY = Math.sin(parallaxX);
+                const x1 = wx * cosY - curZ * sinY;
+                const z1 = curZ * cosY + wx * sinY;
+
+                const cosX = Math.cos(parallaxY);
+                const sinX = Math.sin(parallaxY);
+                const y2 = wy * cosX - z1 * sinX;
+                const z2 = z1 * cosX + wy * sinX;
+
+                const scale = fov / (fov + z2 + 110);
+                if (scale > 0) {
+                    renderList.push({
+                        text: w.text,
+                        screenX: cx + x1 * scale,
+                        screenY: cy + y2 * scale,
+                        z: z2,
+                        scale: scale,
+                        fontSize: Math.max(8.5, (w.fontSize + w.lockFlash * 3.5) * scale),
+                        color: w.lockFlash > 0.25 ? '#FFE4F0' : w.color,
+                        alpha: Math.min(1, eased * 1.15) * Math.max(0.45, Math.min(1, scale)),
+                        glow: w.lockFlash > 0.1 || scale > 0.85
+                    });
+                }
+            }
+
+            // Depth sort back-to-front
+            renderList.sort((a, b) => b.z - a.z);
+
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+
+            for (let i = 0; i < renderList.length; i++) {
+                const item = renderList[i];
+                ctx.save();
+                ctx.globalAlpha = item.alpha;
+                ctx.font = `600 ${item.fontSize.toFixed(1)}px "Plus Jakarta Sans", sans-serif`;
+                ctx.fillStyle = item.color;
+
+                if (item.glow) {
+                    ctx.shadowColor = item.color;
+                    ctx.shadowBlur = 13;
+                }
+
+                ctx.fillText(item.text, item.screenX, item.screenY);
+                ctx.restore();
+            }
+
+            requestAnimationFrame(animate);
+        }
+
+        /**
+         * Open Gift Reveal Overlay & Start Sequential One-by-One Heart Assembly
+         */
+        function openSunflowerGift() {
+            const overlay = document.getElementById('openingOverlay');
+            overlay.classList.add('bloomed');
+            triggerSunshineBloom();
+
+            // Begin bringing in each "I love you" word one by one to form the pink heart
+            startOneByOneHeartAssembly(false);
+
+            if (!isMusicPlaying) {
+                toggleMusicBox(true);
+            }
+        }
+
+        /**
+         * Trigger a radial wave of glowing pink hearts and golden sunflower petals
+         */
+        function triggerSunshineBloom(originX = null, originY = null) {
+            bloomPulse = 1.0;
+            const cx = originX !== null ? originX : width / 2;
+            const cy = originY !== null ? originY : height / 2;
+            const isCustomPoint = originX !== null && originY !== null;
+            const count = isCustomPoint ? 18 : (width < 640 ? 36 : 56);
+
+            for (let i = 0; i < count; i++) {
+                const angle = (i / count) * Math.PI * 2 + (Math.random() - 0.5) * 0.35;
+                const speed = (isCustomPoint ? 1.8 : 2.6) + Math.random() * 4.2;
+                const startRadius = isCustomPoint ? 6 : 65;
+                const spawnHeart = isCustomPoint ? true : (i % 3 !== 0);
+
+                burstParticles.push({
+                    x: cx + Math.cos(angle) * startRadius,
+                    y: cy + Math.sin(angle) * startRadius,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    size: spawnHeart ? (7 + Math.random() * 7) : (2.5 + Math.random() * 3.5),
+                    rotation: spawnHeart ? (Math.random() - 0.5) * 0.6 : (angle + Math.PI / 2),
+                    rotSpeed: (Math.random() - 0.5) * 0.06,
+                    life: 1.0,
+                    kind: spawnHeart ? 'heart' : 'petal',
+                    isPetal: !spawnHeart,
+                    color: spawnHeart
+                        ? PINK_HEART_COLORS[i % PINK_HEART_COLORS.length]
+                        : SUNFLOWER_COLORS[i % SUNFLOWER_COLORS.length]
+                });
+            }
+        }
+
+        /**
+         * Warm Acoustic Music Box Synthesizer (Web Audio API — zero external dependencies)
+         */
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let musicTimer = null;
+        let melodyStep = 0;
+
+        // Warm D Major / B Minor sunlit acoustic arpeggios (frequencies in Hz)
+        const SUNSHINE_CHORDS = [
+            [293.66, 369.99, 440.00, 587.33, 659.25], // Dmaj9
+            [246.94, 369.99, 440.00, 587.33, 739.99], // Bm7
+            [196.00, 293.66, 369.99, 440.00, 587.33], // Gmaj7
+            [220.00, 329.63, 440.00, 554.37, 659.25]  // Asus4 -> A
+        ];
+
+        function playMusicBoxPluck(freq, delay, duration) {
+            if (!audioCtx || !isMusicPlaying) return;
+            const now = audioCtx.currentTime + delay;
+
+            const osc = audioCtx.createOscillator();
+            const chime = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            const chimeGain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            chime.type = 'triangle';
+            chime.frequency.setValueAtTime(freq * 2, now);
+
+            chimeGain.gain.setValueAtTime(0.06, now);
+            chimeGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.9);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(0.048, now + 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+            osc.connect(gain);
+            chime.connect(chimeGain);
+            chimeGain.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(now);
+            chime.start(now);
+            osc.stop(now + duration + 0.05);
+            chime.stop(now + duration + 0.05);
+        }
+
+        function playSunshineSequence() {
+            if (!isMusicPlaying) return;
+            const notes = SUNSHINE_CHORDS[melodyStep % SUNSHINE_CHORDS.length];
+            notes.forEach((freq, idx) => {
+                playMusicBoxPluck(freq, idx * 0.38, 3.2);
+            });
+            melodyStep++;
+        }
+
+        function toggleMusicBox(forceOn = false) {
+            const label = document.getElementById('musicStatusLabel');
+
+            if (!audioCtx) {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioCtx();
+            }
+
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+
+            if (!isMusicPlaying || forceOn) {
+                isMusicPlaying = true;
+                label.textContent = 'Music: On';
+                playSunshineSequence();
+                clearInterval(musicTimer);
+                musicTimer = setInterval(playSunshineSequence, 3200);
+            } else {
+                isMusicPlaying = false;
+                label.textContent = 'Music: Off';
+                clearInterval(musicTimer);
+            }
+        }
+
+        /**
+         * Cycle through world languages in the top spotlight pill once assembly finishes
+         */
+        let spotlightIdx = -1;
+        function startSpotlightCycle() {
+            const phraseEl = document.getElementById('spotlightPhrase');
+            const langEl = document.getElementById('spotlightLang');
+
+            setInterval(() => {
+                // While the sequential assembly is actively running, the assembly controls the spotlight
+                if (isAssembling) return;
+
+                spotlightIdx = (spotlightIdx + 1) % LOVE_LANGUAGES.length;
+                const item = LOVE_LANGUAGES[spotlightIdx];
+
+                phraseEl.style.opacity = '0';
+                langEl.style.opacity = '0';
+
+                setTimeout(() => {
+                    phraseEl.textContent = item.text;
+                    langEl.textContent = item.lang;
+                    phraseEl.style.opacity = '1';
+                    langEl.style.opacity = '1';
+                }, 220);
+            }, 2400);
+
+            phraseEl.style.transition = 'opacity 0.25s ease';
+            langEl.style.transition = 'opacity 0.25s ease';
+        }
+
+        /**
+         * Sync editable title with opening overlay
+         */
+        function syncOverlayTitle() {
+            const val = document.getElementById('dedicationTitle').textContent.trim();
+            if (val) {
+                document.getElementById('overlayTitle').textContent = val;
+            }
+        }
+
+        /**
+         * Center Sunflower Click Handler
+         */
+        function handleCenterSunflowerClick() {
+            if (isPresentationMode) {
+                triggerSunshineBloom();
+            } else {
+                triggerPhotoUpload();
+            }
+        }
+
+        function triggerPhotoUpload() {
+            document.getElementById('photoInput').click();
+        }
+
+        function handlePhotoUpload(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const centerPhoto = document.getElementById('centerPhoto');
+                const defaultIllustration = document.getElementById('defaultIllustration');
+
+                centerPhoto.setAttribute('href', e.target.result);
+                centerPhoto.classList.remove('hidden');
+                defaultIllustration.classList.add('hidden');
+
+                triggerSunshineBloom();
+                showToast('Zayneb is shining in the sunflower 🌻');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        /**
+         * Toggle the personal story modal.
+         */
+        function toggleStoryModal() {
+            const modal = document.getElementById('storyModal');
+            if (modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                triggerSunshineBloom();
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        /**
+         * Toggle the reasons modal.
+         */
+        function toggleReasonsModal() {
+            const modal = document.getElementById('reasonsModal');
+            if (modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                triggerSunshineBloom();
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        /**
+         * Toggle Love Letter Modal
+         */
+        function toggleLoveLetter() {
+            const modal = document.getElementById('loveLetterModal');
+            if (modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                triggerSunshineBloom();
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        /**
+         * Presentation Mode Controls
+         */
+        function enterPresentationMode() {
+            isPresentationMode = true;
+            document.getElementById('bottomControls').classList.add('opacity-0', 'pointer-events-none');
+            document.getElementById('photoUploadPrompt').classList.add('hidden');
+            document.getElementById('photoHoverTint').classList.add('hidden');
+            document.getElementById('letterEditHint').classList.add('hidden');
+
+            ['dedicationTitle', 'dedicationSubtitle', 'letterGreeting', 'letterBody', 'letterSignature', 'storyTitle', 'storyIntro', 'storyNickname', 'storyDistance', 'storyBirthday', 'storyFirstMeeting', 'reasonsTitle', 'reason1', 'reason2', 'reason3', 'reason4', 'reason5'].forEach(id => {
+                const el = document.getElementById(id);
+                el.setAttribute('contenteditable', 'false');
+                el.classList.remove('cursor-text');
+            });
+
+            const presBar = document.getElementById('presentationBar');
+            presBar.classList.remove('hidden');
+            presBar.classList.add('flex');
+
+            triggerSunshineBloom();
+            showToast('Presentation Mode active — ready for Zayneb 🌻');
+        }
+
+        function exitPresentationMode() {
+            isPresentationMode = false;
+            document.getElementById('bottomControls').classList.remove('opacity-0', 'pointer-events-none');
+            document.getElementById('photoUploadPrompt').classList.remove('hidden');
+            document.getElementById('photoHoverTint').classList.remove('hidden');
+            document.getElementById('letterEditHint').classList.remove('hidden');
+
+            ['dedicationTitle', 'dedicationSubtitle', 'letterGreeting', 'letterBody', 'letterSignature', 'storyTitle', 'storyIntro', 'storyNickname', 'storyDistance', 'storyBirthday', 'storyFirstMeeting', 'reasonsTitle', 'reason1', 'reason2', 'reason3', 'reason4', 'reason5'].forEach(id => {
+                const el = document.getElementById(id);
+                el.setAttribute('contenteditable', 'true');
+                el.classList.add('cursor-text');
+            });
+
+            const presBar = document.getElementById('presentationBar');
+            presBar.classList.add('hidden');
+            presBar.classList.remove('flex');
+        }
+
+        /**
+         * Custom Toast Notification (No alert() used)
+         */
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 2600);
+        }
+
+        /**
+         * Mouse & Touch Parallax Interaction + Pink Heart Tap Burst
+         */
+        let pointerDownX = 0;
+        let pointerDownY = 0;
+
+        canvas.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            lastPointerX = e.clientX;
+            lastPointerY = e.clientY;
+            pointerDownX = e.clientX;
+            pointerDownY = e.clientY;
+        });
+
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const dx = e.clientX - lastPointerX;
+            const dy = e.clientY - lastPointerY;
+            targetParallaxX += dx * 0.004;
+            targetParallaxY += dy * 0.004;
+            lastPointerX = e.clientX;
+            lastPointerY = e.clientY;
+        });
+
+        window.addEventListener('mouseup', (e) => {
+            if (isDragging) {
+                const movedDist = Math.hypot(e.clientX - pointerDownX, e.clientY - pointerDownY);
+                if (movedDist < 8) {
+                    triggerSunshineBloom(e.clientX, e.clientY);
+                }
+            }
+            isDragging = false;
+        });
+
+        canvas.addEventListener('touchstart', (e) => {
+            if (e.touches.length === 1) {
+                isDragging = true;
+                lastPointerX = e.touches[0].clientX;
+                lastPointerY = e.touches[0].clientY;
+                pointerDownX = e.touches[0].clientX;
+                pointerDownY = e.touches[0].clientY;
+            }
+        }, { passive: true });
+
+        window.addEventListener('touchmove', (e) => {
+            if (!isDragging || e.touches.length !== 1) return;
+            const dx = e.touches[0].clientX - lastPointerX;
+            const dy = e.touches[0].clientY - lastPointerY;
+            targetParallaxX += dx * 0.005;
+            targetParallaxY += dy * 0.005;
+            lastPointerX = e.touches[0].clientX;
+            lastPointerY = e.touches[0].clientY;
+        }, { passive: true });
+
+        window.addEventListener('touchend', (e) => {
+            if (isDragging && e.changedTouches && e.changedTouches.length === 1) {
+                const t = e.changedTouches[0];
+                const movedDist = Math.hypot(t.clientX - pointerDownX, t.clientY - pointerDownY);
+                if (movedDist < 10) {
+                    triggerSunshineBloom(t.clientX, t.clientY);
+                }
+            }
+            isDragging = false;
+        });
+
+        // Double click / tap replays the one-by-one heart assembly
+        canvas.addEventListener('dblclick', () => startOneByOneHeartAssembly(true));
+
+        window.addEventListener('resize', resizeCanvas);
+
+        // Explicitly bind global functions to window for inline HTML handlers
+        window.openSunflowerGift = openSunflowerGift;
+        window.startOneByOneHeartAssembly = startOneByOneHeartAssembly;
+        window.handleCenterSunflowerClick = handleCenterSunflowerClick;
+        window.triggerPhotoUpload = triggerPhotoUpload;
+        window.handlePhotoUpload = handlePhotoUpload;
+        window.toggleLoveLetter = toggleLoveLetter;
+        window.toggleStoryModal = toggleStoryModal;
+        window.toggleReasonsModal = toggleReasonsModal;
+        window.toggleMusicBox = toggleMusicBox;
+        window.enterPresentationMode = enterPresentationMode;
+        window.exitPresentationMode = exitPresentationMode;
+        window.syncOverlayTitle = syncOverlayTitle;
+
+        // Escape closes any open letter/story panel.
+        window.addEventListener('keydown', (event) => {
+            if (event.key !== 'Escape') return;
+            ['loveLetterModal', 'storyModal', 'reasonsModal'].forEach(id => {
+                const modal = document.getElementById(id);
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            });
+        });
+
+        // Initialize on Window Load
+        window.onload = function() {
+            buildSunflowerSVG();
+            resizeCanvas();
+            initScene();
+            startSpotlightCycle();
+            animate();
+        };
+    </script>
+</body>
+</html>
